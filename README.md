@@ -17,11 +17,10 @@ I am also growing my skills in AI Engineering, with a focus on RAG and AI Agents
 ---
 
 ### 🛠️ What I Work With
-- **Backend:** FastAPI, .NET Core, ASP.NET Core, Entity Framework Core, PostgreSQL, SQL Server, REST APIs
+- **Backend:** FastAPI, .NET Core, ASP.NET Core, Entity Framework Core, PostgreSQL, SQL Server
 - **Mobile:** Flutter, Dart
 - **AI Engineering:** Python, LangChain, LangGraph, RAG, AI Agents
 - **DevOps:** CI/CD, Git, GitHub
-
 ---
 
 ### 🛠️ Tech Stack
