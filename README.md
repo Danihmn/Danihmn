@@ -1,5 +1,5 @@
-<h1 align="center">Hi, I'm Daniel 👋</h1>
-<h3 align="center">Software Developer | Backend & Mobile</h3>
+<h1 align="center">Hello, I'm Daniel 👋</h1>
+<h3 align="center">Software Developer | Backend, Mobile & AI Engineering</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/daniel-eduardo-pratta-bezerra/" target="_blank">
@@ -10,7 +10,17 @@
 ---
 
 ### 🚀 About Me
-I build backend systems, APIs, mobile apps and improving AI skills.
+I am a full-stack developer. I build backend systems, APIs and mobile apps, and I take products from the first idea to production, including CI/CD and deploy workflows.
+
+I am also growing my skills in AI Engineering, with a focus on RAG and AI Agents, and I want to bring these ideas into real products.
+
+---
+
+### 🛠️ What I Work With
+- **Backend:** FastAPI, .NET Core, ASP.NET Core, Entity Framework Core, PostgreSQL, SQL Server, REST APIs
+- **Mobile:** Flutter, Dart
+- **AI Engineering:** Python, LangChain, LangGraph, RAG, AI Agents
+- **DevOps:** CI/CD, Git, GitHub
 
 ---
 
