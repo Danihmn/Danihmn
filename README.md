@@ -1,5 +1,5 @@
 <h1 align="center">Hello, I'm Daniel 👋</h1>
-<h3 align="center">Software Developer | Backend, Mobile & AI Engineering</h3>
+<h3 align="center">Software Engineer | Backend, Mobile, AI Engineering & Machine Learning</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/daniel-eduardo-pratta-bezerra/" target="_blank">
@@ -10,9 +10,9 @@
 ---
 
 ### 🚀 About Me
-I am a full-stack developer. I build backend systems, APIs and mobile apps, and I take products from the first idea to production, including CI/CD and deploy workflows.
+I am a full-stack engineer. I build backend systems, APIs and mobile apps, and I take products from the first idea to production, including CI/CD and deploy workflows.
 
-I am also growing my skills in AI Engineering, with a focus on RAG and AI Agents, and I want to bring these ideas into real products.
+I am also growing my skills in AI Engineering, with a focus on RAG, AI Agents and Machine Learning, and I want to bring these ideas into real products.
 
 ---
 
@@ -32,7 +32,11 @@ I am also growing my skills in AI Engineering, with a focus on RAG and AI Agents
   <img height="45em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
   <img height="45em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
   <img height="45em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
+</p>
+
+<p align="left">
   <img height="45em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" />
+  <img height="45em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/aspire/aspire-original.svg" />        
   <img height="45em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" />
   <img height="45em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" />
 </p>
@@ -48,6 +52,17 @@ I am also growing my skills in AI Engineering, with a focus on RAG and AI Agents
 <p align="left">
   <img height="45em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
   <img height="45em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-plain.svg" />
+</p>
+
+<p align="left">
+  <img height="45em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" />       
+  <img height="45em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" />
+</p>       
+
+<p align="left">
+  <img height="45em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" />
+  <img height="45em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" />
+  <img height="45em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original-wordmark.svg" />
 </p>
 
 ---
