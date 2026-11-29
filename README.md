@@ -65,6 +65,12 @@ I am also growing my skills in AI Engineering, with a focus on RAG, AI Agents an
   <img height="45em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original-wordmark.svg" />
 </p>
 
+<p align="left">
+  <img height="45em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/claude/claude-original.svg" />
+  <img height="45em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/codex/codex-original.svg" />       
+  <img height="45em" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubcopilot/githubcopilot-plain-wordmark.svg" />          
+</p> 
+
 ---
 
 ### 📫 Contact
